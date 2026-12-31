@@ -1,0 +1,20 @@
+[package]
+name = "glaucusdb"
+description = "GlaucusDB server: a single-binary time-series database with a KairosDB-compatible API"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+axum = "0.8.9"
+clap = { version = "4.6.10", features = ["derive"] }
+glaucus-storage = { path = "../glaucus-storage" }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.158"
+tokio = { version = "1.55.1", features = ["rt-multi-thread", "macros", "net", "signal", "time"] }
+tracing = "0.1.45"
+tracing-subscriber = "0.3.24"
+
+[dev-dependencies]
+tempfile = "3.27.0"

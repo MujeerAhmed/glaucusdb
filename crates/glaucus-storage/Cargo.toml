@@ -1,0 +1,18 @@
+[package]
+name = "glaucus-storage"
+description = "Storage engine for GlaucusDB: write-ahead log, memtable and time-partitioned Parquet files"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+arrow-array = "60.3.0"
+arrow-schema = "60.3.0"
+crc32fast = "1.5.6"
+parquet = { version = "60.3.0", default-features = false, features = ["arrow", "zstd"] }
+serde_json = "1.0.158"
+thiserror = "2.0.28"
+
+[dev-dependencies]
+tempfile = "3.27.0"
